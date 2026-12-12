@@ -1,0 +1,335 @@
+/* ==========================================================
+   COLORS & FONTS  (change these and the whole site changes)
+   ========================================================== */
+:root {
+  --deep: #0f3d3e;      /* dark teal green */
+  --sea: #1f7a8c;       /* sea blue */
+  --mango: #f4a024;     /* accent / buttons */
+  --paper: #f7fafb;     /* page background */
+  --text: #1c2b2d;      /* body text */
+  --muted: #5a6c70;     /* lighter text */
+
+  --font-heading: "Bricolage Grotesque", Arial, sans-serif;
+  --font-body: "Nunito Sans", Arial, sans-serif;
+}
+
+/* ==========================================================
+   RESET: remove default spacing so we start clean
+   ========================================================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;   /* smooth scroll when clicking menu links */
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--text);
+  background: var(--paper);
+  line-height: 1.6;
+}
+
+img {
+  display: block;
+  width: 100%;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+h1, h2, h3 {
+  font-family: var(--font-heading);
+  line-height: 1.15;
+}
+
+/* ==========================================================
+   HEADER
+   ========================================================== */
+.site-header {
+  position: fixed;           /* stays at top while scrolling */
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 5%;
+  background: rgba(15, 61, 62, 0.92);
+  color: white;
+}
+
+.logo {
+  font-family: var(--font-heading);
+  font-weight: 800;
+  font-size: 1.4rem;
+}
+
+.site-header nav {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.site-header nav a:hover {
+  color: var(--mango);
+}
+
+.nav-button {
+  background: var(--mango);
+  color: var(--deep);
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+.site-header nav a.nav-button:hover {
+  color: var(--deep);
+  background: white;
+}
+
+/* ==========================================================
+   HERO
+   ========================================================== */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: flex-end;
+  padding: 0 5% 10vh;
+  color: white;
+  /* dark gradient on top of the photo so text is easy to read */
+  background:
+    linear-gradient(to top, rgba(15, 61, 62, 0.85), rgba(15, 61, 62, 0.1) 70%),
+    url("https://loremflickr.com/1600/1000/srilanka,landscape?lock=1") center / cover no-repeat;
+  background-color: var(--deep);  /* shows if the image fails to load */
+}
+
+.hero-text {
+  max-width: 620px;
+}
+
+.hero h1 {
+  font-size: clamp(2.4rem, 6vw, 4.2rem);  /* grows and shrinks with screen */
+  font-weight: 800;
+  margin-bottom: 16px;
+}
+
+.hero p {
+  font-size: 1.15rem;
+  margin-bottom: 28px;
+}
+
+/* ==========================================================
+   BUTTON
+   ========================================================== */
+.btn {
+  display: inline-block;
+  background: var(--mango);
+  color: var(--deep);
+  font-weight: 600;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  padding: 14px 28px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn:hover {
+  background: white;
+}
+
+/* ==========================================================
+   GENERAL SECTIONS
+   ========================================================== */
+.section {
+  padding: 90px 5%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.section h2 {
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+  margin-bottom: 8px;
+  color: var(--deep);
+}
+
+.section-intro {
+  color: var(--muted);
+  margin-bottom: 40px;
+}
+
+/* ==========================================================
+   DESTINATION CARDS
+   ========================================================== */
+.card-grid {
+  display: grid;
+  /* as many columns as fit, each at least 280px wide */
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 28px;
+}
+
+.card {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 14px rgba(15, 61, 62, 0.1);
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+}
+
+.card img {
+  height: 210px;
+  object-fit: cover;     /* crops image nicely instead of stretching */
+  background: var(--sea);
+}
+
+.card-body {
+  padding: 20px;
+}
+
+.card-body h3 {
+  font-size: 1.4rem;
+  margin-bottom: 8px;
+}
+
+.card-body p {
+  color: var(--muted);
+  margin-bottom: 14px;
+}
+
+.tag {
+  display: inline-block;
+  background: #e3f1f4;
+  color: var(--sea);
+  font-weight: 600;
+  font-size: 0.85rem;
+  padding: 4px 12px;
+  border-radius: 20px;
+}
+
+/* ==========================================================
+   WHY US (dark band across the full width)
+   ========================================================== */
+.section-dark {
+  max-width: none;               /* full width background */
+  background: var(--deep);
+  color: white;
+}
+
+.section-dark h2 {
+  color: white;
+  margin-bottom: 40px;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.feature h3 {
+  color: var(--mango);
+  font-size: 1.3rem;
+  margin-bottom: 8px;
+}
+
+/* ==========================================================
+   GALLERY
+   ========================================================== */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 14px;
+  margin-top: 30px;
+}
+
+.gallery img {
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 10px;
+  background: var(--sea);
+}
+
+/* ==========================================================
+   CONTACT FORM
+   ========================================================== */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-width: 560px;
+}
+
+.contact-form label {
+  font-weight: 600;
+  margin-top: 10px;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+  padding: 12px;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  border: 1px solid #c5d3d6;
+  border-radius: 6px;
+  background: white;
+}
+
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+  outline: 2px solid var(--sea);
+  border-color: var(--sea);
+}
+
+.contact-form .btn {
+  margin-top: 20px;
+  align-self: flex-start;
+  background: var(--deep);
+  color: white;
+}
+
+.contact-form .btn:hover {
+  background: var(--sea);
+}
+
+/* ==========================================================
+   FOOTER
+   ========================================================== */
+.site-footer {
+  background: var(--deep);
+  color: white;
+  text-align: center;
+  padding: 30px 5%;
+  font-size: 0.95rem;
+}
+
+/* ==========================================================
+   MOBILE: small screens (phones)
+   ========================================================== */
+@media (max-width: 700px) {
+  .site-header nav a:not(.nav-button) {
+    display: none;      /* hide menu links, keep the button */
+  }
+
+  .section {
+    padding: 60px 5%;
+  }
+}

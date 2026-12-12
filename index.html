@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lanka Trails | Travel Sri Lanka</title>
+  <meta name="description" content="Plan your trip around Sri Lanka: beaches, mountains, ancient cities and tea country.">
+
+  <!-- Google Fonts (optional - site still works without internet) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Nunito+Sans:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- Link to our CSS file -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ 1. HEADER / NAVIGATION ============ -->
+  <header class="site-header">
+    <a href="#home" class="logo">Lanka Trails</a>
+    <nav>
+      <a href="#destinations">Destinations</a>
+      <a href="#why-us">Why us</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact" class="nav-button">Plan my trip</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ============ 2. HERO (the big top section) ============ -->
+    <section id="home" class="hero">
+      <div class="hero-text">
+        <h1>See the island at its own pace.</h1>
+        <p>Beaches in the south, tea hills in the middle, ancient cities in the north. Tell us what you like and we will build the trip.</p>
+        <a href="#destinations" class="btn">Browse destinations</a>
+      </div>
+    </section>
+
+    <!-- ============ 3. DESTINATIONS ============ -->
+    <section id="destinations" class="section">
+      <h2>Where do you want to go?</h2>
+      <p class="section-intro">Six places most travellers start with.</p>
+
+      <div class="card-grid">
+
+        <article class="card">
+          <img imge src="data:image/jpeg;base64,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"
+          <div class="card-body">
+            <h3>Sigiriya</h3>
+            <p>Climb the 200 m rock fortress at sunrise, then see the frescoes on the way down.</p>
+            <span class="tag">2 days</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://loremflickr.com/800/600/ella,train?lock=12" alt="Train through Ella">
+          <div class="card-body">
+            <h3>Ella</h3>
+            <p>Ride the blue train, walk to Nine Arches Bridge and hike Little Adam's Peak.</p>
+            <span class="tag">3 days</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://loremflickr.com/800/600/mirissa,beach?lock=13" alt="Mirissa beach">
+          <div class="card-body">
+            <h3>Mirissa</h3>
+            <p>Golden beach, surf breaks and whale watching from November to April.</p>
+            <span class="tag">3 days</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://loremflickr.com/800/600/kandy,temple?lock=14" alt="Temple in Kandy">
+          <div class="card-body">
+            <h3>Kandy</h3>
+            <p>Visit the Temple of the Tooth and walk around the lake in the evening.</p>
+            <span class="tag">2 days</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://loremflickr.com/800/600/nuwaraeliya,tea?lock=15" alt="Tea plantation in Nuwara Eliya">
+          <div class="card-body">
+            <h3>Nuwara Eliya</h3>
+            <p>Cool air, tea estates and a factory tour ending with a fresh cup.</p>
+            <span class="tag">2 days</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://loremflickr.com/800/600/galle,fort?lock=16" alt="Galle Fort">
+          <div class="card-body">
+            <h3>Galle Fort</h3>
+            <p>Walk the old ramparts at sunset and stop at the cafes inside the fort.</p>
+            <span class="tag">1 day</span>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ============ 4. WHY US ============ -->
+    <section id="why-us" class="section section-dark">
+      <h2>Why travel with us</h2>
+      <div class="feature-grid">
+        <div class="feature">
+          <h3>Local drivers</h3>
+          <p>English-speaking drivers who know the roads and the best stops.</p>
+        </div>
+        <div class="feature">
+          <h3>Flexible plans</h3>
+          <p>Change days, hotels or routes up to 48 hours before you leave.</p>
+        </div>
+        <div class="feature">
+          <h3>Clear prices</h3>
+          <p>One price for transport, stays and entry tickets. No surprise extras.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 5. GALLERY ============ -->
+    <section id="gallery" class="section">
+      <h2>On the road</h2>
+      <div class="gallery">
+        <img src="https://loremflickr.com/600/600/srilanka,elephant?lock=21" alt="Elephants in Sri Lanka">
+        <img src="https://loremflickr.com/600/600/srilanka,waterfall?lock=22" alt="Waterfall in Sri Lanka">
+        <img src="https://loremflickr.com/600/600/srilanka,beach?lock=23" alt="Sri Lankan coast">
+        <img src="https://loremflickr.com/600/600/srilanka,tea?lock=24" alt="Tea hills">
+      </div>
+    </section>
+
+    <!-- ============ 6. CONTACT ============ -->
+    <section id="contact" class="section contact">
+      <h2>Plan my trip</h2>
+      <p class="section-intro">Send your dates and we will reply within a day.</p>
+
+      <form class="contact-form" action="#" method="post">
+        <label for="name">Your name</label>
+        <input type="text" id="name" name="name" placeholder="Nimal Perera" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+        <label for="days">How many days?</label>
+        <select id="days" name="days">
+          <option>3 to 5 days</option>
+          <option>6 to 10 days</option>
+          <option>More than 10 days</option>
+        </select>
+
+        <label for="message">What do you want to see?</label>
+        <textarea id="message" name="message" rows="4" placeholder="Beaches, hiking, temples..."></textarea>
+
+        <button type="submit" class="btn">Send request</button>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- ============ 7. FOOTER ============ -->
+  <footer class="site-footer">
+    <p>&copy; 2026 Lanka Trails. All rights reserved.</p>
+    <p>hello@lankatrails.example</p>
+  </footer>
+
+</body>
+</html>
